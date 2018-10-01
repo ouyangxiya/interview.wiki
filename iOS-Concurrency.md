@@ -9,3 +9,25 @@
 
 ### Synchronous Methods Vs Asynchronous Methods
 The sync method returns the control to the current queue after the entire task has been completed and thus, blocks the current queue. sync as opposed to the sync method, returns the control to the current queue immediately after the launch of the task on a different queue without waiting for it to end. So the async method does not block the task execution on the current queue.
+
+### Global Dispatch Queues
+* Main queue - UI manipulations (first priority f GDQ)
+`let main = DispatchQueue.main`
+* Four backgroud queues with different QoS capabilities and prioprities
+
+Highiest priority:
+`let userInteractiveQueue = DispatchQueue.global(qos: .userInteractive)
+
+let userInitiatedQueue = DispatchQueue.global(qos: .userInitiated)
+
+let utilityQueue = DispatchQueue.global(qos: .utility)`
+
+Lowest priority:
+
+`let backgroundQueue = DispatchQueue.global(.background)`
+
+Default priority:
+
+`let defaultQueue = DispatchQueue.global()`
+
+
