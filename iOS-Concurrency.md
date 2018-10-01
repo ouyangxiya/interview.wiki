@@ -12,15 +12,17 @@ The sync method returns the control to the current queue after the entire task h
 
 ### Global Dispatch Queues
 * Main queue - UI manipulations (first priority f GDQ)
+
 `let main = DispatchQueue.main`
 * Four backgroud queues with different QoS capabilities and prioprities
 
 Highiest priority:
-`let userInteractiveQueue = DispatchQueue.global(qos: .userInteractive)
 
-let userInitiatedQueue = DispatchQueue.global(qos: .userInitiated)
+`let userInteractiveQueue = DispatchQueue.global(qos: .userInteractive)`
 
-let utilityQueue = DispatchQueue.global(qos: .utility)`
+`let userInitiatedQueue = DispatchQueue.global(qos: .userInitiated)`
+
+`let utilityQueue = DispatchQueue.global(qos: .utility)`
 
 Lowest priority:
 
