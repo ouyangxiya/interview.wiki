@@ -11,6 +11,11 @@
 The sync method returns the control to the current queue after the entire task has been completed and thus, blocks the current queue. sync as opposed to the sync method, returns the control to the current queue immediately after the launch of the task on a different queue without waiting for it to end. So the async method does not block the task execution on the current queue.
 
 ### Global Dispatch Queues
+
+[Operation Queues](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationQueues/OperationQueues.html)
+
+Serial, Cocurrent and Main dispatch queue
+
 * Main queue - UI manipulations (first priority f GDQ)
 
 `let main = DispatchQueue.main`
