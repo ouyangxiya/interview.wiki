@@ -13,8 +13,11 @@ The sync method returns the control to the current queue after the entire task h
 ### Global Dispatch Queues
 
 [Operation Queues](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationQueues/OperationQueues.html)
+* Dispatch Queue types
 
-Serial, Cocurrent and Main dispatch queue
+Serial 
+Cocurrent 
+Main dispatch queue - globally available serial queue that executes tasks on the application’s main thread
 
 * Main queue - UI manipulations (first priority f GDQ)
 
