@@ -26,6 +26,7 @@ Main dispatch queue - globally available serial queue that executes tasks on the
 Dispatch groups: Dispatch groups are a way to block a thread until one or more tasks finish executing. You can use this behavior in places where you cannot make progress until all of the specified tasks are complete.
 
 Dispatch semaphores: Dispatch semaphores call down to the kernel only when the calling thread needs to be blocked because the semaphore is unavailable. Using Dispatch Semaphores to Regulate the Use of Finite Resources.
+
 `// Create the semaphore, specifying the initial pool size`
 `dispatch_semaphore_t fd_sema = dispatch_semaphore_create(getdtablesize() / 2);`
  
