@@ -10,14 +10,24 @@
 ### Synchronous Methods Vs Asynchronous Methods
 The sync method returns the control to the current queue after the entire task has been completed and thus, blocks the current queue. sync as opposed to the sync method, returns the control to the current queue immediately after the launch of the task on a different queue without waiting for it to end. So the async method does not block the task execution on the current queue.
 
-### Global Dispatch Queues
-
+### Dispatch Queues
 [Operation Queues](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationQueues/OperationQueues.html)
+
 * Dispatch Queue types
 
 Serial 
-Cocurrent 
+
+Concurrent 
+
 Main dispatch queue - globally available serial queue that executes tasks on the application’s main thread
+
+* Queue-Related Technologies
+
+Dispatch groups: Dispatch groups are a way to block a thread until one or more tasks finish executing. You can use this behavior in places where you cannot make progress until all of the specified tasks are complete.
+
+Dispatch semaphores, Dispatch sources
+
+### Global Dispatch Queues
 
 * Main queue - UI manipulations (first priority f GDQ)
 
