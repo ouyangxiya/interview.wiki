@@ -58,7 +58,9 @@ close(fd);
 dispatch_semaphore_signal(fd_sema);
 ```
 
-Dispatch sources
+Dispatch sources： You can use dispatch sources to monitor events such as process notifications, signals, and descriptor events among others. When an event occurs, the dispatch source submits your task code asynchronously to the specified dispatch queue for processing。
+
+Timer dispatch， Signal dispatch， Descriptor sources ， Process dispatch sources， Mach port dispatch sources，Custom dispatch sources
 
 ### Global Dispatch Queues
 
