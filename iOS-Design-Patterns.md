@@ -10,3 +10,7 @@ MVC still works well in many cases where user interface is simpler and controlle
 
 ### MVVM
 ![](https://cdn-images-1.medium.com/max/1600/0*lF2hQpgjPUp6kpF6.png)
+ViewModel is the new component here, responsible for the non-UI related handling.
+In MVVM though, a view model, as its name suggests, is the view specific representation of the model. View owns a view model which in turn owns a model. A small example of a view model’s data processing could be, a model may have a timestamp in millis but a view would want to represent that in a user-friendly manner. In this case, the view model would be responsible to convert the timestamp(millis) to the formatted date string.  To achieve binding efficiently, developers have started chaining MVVM with the reactive approach( a better way to implement binding than through KVO or notifications)
+
+### VIPER 
