@@ -62,6 +62,8 @@ Dispatch sources： You can use dispatch sources to monitor events such as proce
 
 Timer dispatch， Signal dispatch， Descriptor sources ， Process dispatch sources， Mach port dispatch sources，Custom dispatch sources
 
+### [Operation Queue](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationObjects/OperationObjects.html#//apple_ref/doc/uid/TP40008091-CH101-SW1)
+
 ### Global Dispatch Queues
 
 * Main queue - UI manipulations (first priority f GDQ)
