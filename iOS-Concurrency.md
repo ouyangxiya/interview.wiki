@@ -63,6 +63,10 @@ Timer dispatch， Signal dispatch， Descriptor sources ， Process dispatch sou
 
 ### [Operation Queue](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationObjects/OperationObjects.html#//apple_ref/doc/uid/TP40008091-CH101-SW1)
 
+** Operation Objects -- An operation object is an instance of the NSOperation class (in the Foundation framework) that you use to encapsulate work you want your application to perform.
+
+
+
 ### Global Dispatch Queues
 
 * Main queue - UI manipulations (first priority f GDQ)
