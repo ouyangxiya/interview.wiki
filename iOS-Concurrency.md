@@ -51,7 +51,12 @@ Timer dispatch， Signal dispatch， Descriptor sources ， Process dispatch sou
 
 ### [Operation Queue](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationObjects/OperationObjects.html#//apple_ref/doc/uid/TP40008091-CH101-SW1)
 
-##### Operation Objects -- An operation object is an instance of the NSOperation class (in the Foundation framework) that you use to encapsulate work you want your application to perform.
+#### Operation Objects
+An operation object is an instance of the NSOperation class (in the Foundation framework) that you use to encapsulate work you want your application to perform.
+
+* NSInvocationOperation：   invokes the selector you specify on the object you specify
+* NSBlockOperation：  A class you use as-is to execute one or more block objects concurrently.
+* NSOperation:  The base class for defining custom operation objects
 
 
 
