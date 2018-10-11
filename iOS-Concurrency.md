@@ -65,7 +65,7 @@ An operation object is an instance of the NSOperation class (in the Foundation f
 * prioritizing operations and thereby affecting their relative execution order.[setQueuePriority:](https://developer.apple.com/documentation/foundation/operation/1411204-queuepriority)
 * Support for canceling semantics that allow you to halt an operation while it is executing. Call cacel method.
 
-
+#### Concurrent Versus Non-concurrent Operations
 
 
 ### Global Dispatch Queues
