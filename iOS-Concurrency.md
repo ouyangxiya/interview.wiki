@@ -61,7 +61,7 @@ An operation object is an instance of the NSOperation class (in the Foundation f
 [addDependency:](https://developer.apple.com/documentation/foundation/nsoperation/1412859-adddependency)
 
 * Support for an optional completion block, which is executed after the operation’s main task finishes.
-[setCompletionBlock:](setCompletionBlock:https://developer.apple.com/documentation/foundation/nsoperation/1408085-completionblock)
+[setCompletionBlock:](https://developer.apple.com/documentation/foundation/nsoperation/1408085-completionblock)
 
 
 
