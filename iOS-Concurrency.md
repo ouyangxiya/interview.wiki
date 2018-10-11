@@ -1,15 +1,3 @@
-### Serial Queue VS Concurrent Queue
-* Serial/Consecutive queue
-
-  Serial or consecutive, when the closure at the top of the queue gets pulled by iOS and operates until it ends, then pulls another queue element and so on.
-
-* Concurrent/multithreaded queue
-  
-  when the system pulls a closure at the top of the queue and initiates its execution in a certain thread.
-
-### Synchronous Methods Vs Asynchronous Methods
-The sync method returns the control to the current queue after the entire task has been completed and thus, blocks the current queue. sync as opposed to the sync method, returns the control to the current queue immediately after the launch of the task on a different queue without waiting for it to end. So the async method does not block the task execution on the current queue.
-
 ### [Dispatch Queues](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationQueues/OperationQueues.html#//apple_ref/doc/uid/TP40008091-CH102-SW1)
 
 * Dispatch Queue types
@@ -63,7 +51,9 @@ Timer dispatch， Signal dispatch， Descriptor sources ， Process dispatch sou
 
 ### [Operation Queue](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationObjects/OperationObjects.html#//apple_ref/doc/uid/TP40008091-CH101-SW1)
 
-** Operation Objects -- An operation object is an instance of the NSOperation class (in the Foundation framework) that you use to encapsulate work you want your application to perform.
+##### Operation Objects -- An operation object is an instance of the NSOperation class (in the Foundation framework) that you use to encapsulate work you want your application to perform.
+
+
 
 
 
