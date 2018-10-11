@@ -1,6 +1,6 @@
 ### [Dispatch Queues](https://developer.apple.com/library/archive/documentation/General/Conceptual/ConcurrencyProgrammingGuide/OperationQueues/OperationQueues.html#//apple_ref/doc/uid/TP40008091-CH102-SW1)
 
-* Dispatch Queue types
+#### Dispatch Queue types
 
 Serial 
 
@@ -8,9 +8,9 @@ Concurrent
 
 Main dispatch queue - globally available serial queue that executes tasks on the application’s main thread
 
-* Queue-Related Technologies
+#### Queue-Related Technologies
 
-Dispatch groups: Dispatch groups are a way to block a thread until one or more tasks finish executing. You can use this behavior in places where you cannot make progress until all of the specified tasks are complete.
+* Dispatch groups: Dispatch groups are a way to block a thread until one or more tasks finish executing. You can use this behavior in places where you cannot make progress until all of the specified tasks are complete.
 
 ```dispatch_queue_t queue = dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0);
 dispatch_group_t group = dispatch_group_create();
@@ -31,7 +31,7 @@ dispatch_release(group);
 ```
 
 
-Dispatch semaphores: Dispatch semaphores call down to the kernel only when the calling thread needs to be blocked because the semaphore is unavailable. Using Dispatch Semaphores to Regulate the Use of Finite Resources.
+* Dispatch semaphores: Dispatch semaphores call down to the kernel only when the calling thread needs to be blocked because the semaphore is unavailable. Using Dispatch Semaphores to Regulate the Use of Finite Resources.
 ```
 // Create the semaphore, specifying the initial pool size
 dispatch_semaphore_t fd_sema = dispatch_semaphore_create(getdtablesize() / 2);
@@ -45,7 +45,7 @@ close(fd);
 dispatch_semaphore_signal(fd_sema);
 ```
 
-Dispatch sources： You can use dispatch sources to monitor events such as process notifications, signals, and descriptor events among others. When an event occurs, the dispatch source submits your task code asynchronously to the specified dispatch queue for processing。
+* Dispatch sources： You can use dispatch sources to monitor events such as process notifications, signals, and descriptor events among others. When an event occurs, the dispatch source submits your task code asynchronously to the specified dispatch queue for processing。
 
 Timer dispatch， Signal dispatch， Descriptor sources ， Process dispatch sources， Mach port dispatch sources，Custom dispatch sources
 
