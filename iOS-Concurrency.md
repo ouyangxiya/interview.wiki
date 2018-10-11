@@ -56,6 +56,11 @@ An operation object is an instance of the NSOperation class (in the Foundation f
 * NSBlockOperation：  A class you use as-is to execute one or more block objects concurrently.
 * NSOperation:  The base class for defining custom operation objects
 
+#### Operation objects key features
+* Support for the establishment of graph-based dependencies between operation objects. [https://developer.apple.com/documentation/foundation/nsoperation/1412859-adddependency](addDependency:)
+
+* Support for an optional completion block, which is executed after the operation’s main task finishes. [https://developer.apple.com/documentation/foundation/nsoperation/1408085-completionblock](setCompletionBlock:)
+
 
 
 
