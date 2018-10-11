@@ -58,12 +58,10 @@ An operation object is an instance of the NSOperation class (in the Foundation f
 
 #### Operation objects key features
 * Support for the establishment of graph-based dependencies between operation objects
-
-[https://developer.apple.com/documentation/foundation/nsoperation/1412859-adddependency](addDependency:)
+[addDependency:](https://developer.apple.com/documentation/foundation/nsoperation/1412859-adddependency)
 
 * Support for an optional completion block, which is executed after the operation’s main task finishes.
-
-[https://developer.apple.com/documentation/foundation/nsoperation/1408085-completionblock](setCompletionBlock:)
+[setCompletionBlock:](setCompletionBlock:https://developer.apple.com/documentation/foundation/nsoperation/1408085-completionblock)
 
 
 
