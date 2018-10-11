@@ -2,11 +2,9 @@
 
 #### Dispatch Queue types
 
-Serial 
-
-Concurrent 
-
-Main dispatch queue - globally available serial queue that executes tasks on the application’s main thread
+* Serial 
+* Concurrent 
+* Main dispatch queue - globally available serial queue that executes tasks on the application’s main thread
 
 #### Queue-Related Technologies
 
