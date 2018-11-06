@@ -33,4 +33,8 @@ print("The status message is \(http404Error.1)")
 Name the individual element when tuple is defined
 ```
 let http200Status = (statusCode: 200, description: "OK")
+print("The status code is \(http200Status.statusCode)")
+// Prints "The status code is 200"
+print("The status message is \(http200Status.description)")
+// Prints "The status message is OK"
 ```
