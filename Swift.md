@@ -29,3 +29,8 @@ print("The status code is \(http404Error.0)")
 print("The status message is \(http404Error.1)")
 // Prints "The status message is Not Found"
 ```
+
+Name the individual element when tuple is defined
+```
+let http200Status = (statusCode: 200, description: "OK")
+```
