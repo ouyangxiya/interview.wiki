@@ -157,9 +157,55 @@ The nil-coalescing operator (a ?? b) unwraps an optional a if it contains a valu
 The nil-coalescing operator is shorthand for the code below:
 `a != nil ? a! : b`
 
-### Range Operators
+### Range Operators && Half-Open Range Operator && One-Sided Ranges
+
 ```
 for index in 1...5 {
     print("\(index) times 5 is \(index * 5)")
 }
+// 1 times 5 is 5
+// 2 times 5 is 10
+// 3 times 5 is 15
+// 4 times 5 is 20
+// 5 times 5 is 25
+```
+
+```
+let names = ["Anna", "Alex", "Brian", "Jack"]
+let count = names.count
+for i in 0..<count {
+    print("Person \(i + 1) is called \(names[i])")
+}
+// Person 1 is called Anna
+// Person 2 is called Alex
+// Person 3 is called Brian
+// Person 4 is called Jack
+```
+
+```
+for name in names[2...] {
+    print(name)
+}
+// Brian
+// Jack
+
+for name in names[...2] {
+    print(name)
+}
+// Anna
+// Alex
+// Brian
+```
+```
+for name in names[..<2] {
+    print(name)
+}
+// Anna
+// Alex
+```
+```
+let range = ...5
+range.contains(7)   // false
+range.contains(4)   // true
+range.contains(-1)  // true
 ```
