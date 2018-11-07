@@ -1,3 +1,5 @@
+# The Basics
+
 ### Type Aliases
 ```
 typealias AudioSample = UInt16
