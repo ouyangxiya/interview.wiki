@@ -127,3 +127,37 @@ if age > 10 {
     assertionFailure("A person's age can't be less than zero.")
 }
 ```
+# Basic Operators
+
+### Assignment Operator
+Unlike the assignment operator in C and Objective-C, the assignment operator in Swift does not itself return a value. 
+```
+if x = y {
+    // This is not valid, because x = y does not return a value.
+}
+```
+### Arithmetic Operators
+Unlike the arithmetic operators in C and Objective-C, the Swift arithmetic operators don’t allow values to overflow by default. You can opt in to value overflow behavior by using Swift’s overflow operators (such as a &+ b).
+
+### Comparison Operators
+The Swift standard library includes tuple comparison operators for tuples with fewer than seven elements. To compare tuples with seven or more elements, you must implement the comparison operators yourself.
+```
+(1, "zebra") < (2, "apple")   // true because 1 is less than 2; "zebra" and "apple" are not compared
+(3, "apple") < (3, "bird")    // true because 3 is equal to 3, and "apple" is less than "bird"
+(4, "dog") == (4, "dog")      // true because 4 is equal to 4, and "dog" is equal to "dog"
+```
+```
+("blue", -1) < ("purple", 1)        // OK, evaluates to true
+("blue", false) < ("purple", true)  // Error because < can't compare Boolean values
+```
+### Nil-Coalescing Operator
+The nil-coalescing operator (a ?? b) unwraps an optional a if it contains a value, or returns a default value b if a is nil. 
+The nil-coalescing operator is shorthand for the code below:
+`a != nil ? a! : b`
+
+### Range Operators
+```
+for index in 1...5 {
+    print("\(index) times 5 is \(index * 5)")
+}
+```
