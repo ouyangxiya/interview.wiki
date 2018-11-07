@@ -109,3 +109,21 @@ do {
     buyGroceries(ingredients)
 }
 ```
+### Assertions and Preconditions
+The difference between assertions and preconditions is in when they’re checked: Assertions are checked only in debug builds, but preconditions are checked in both debug and production builds. If you compile in unchecked mode (-Ounchecked), preconditions aren’t checked. 
+
+```
+let age = -3
+assert(age >= 0, "A person's age can't be less than zero.")
+// This assertion fails because -3 is not >= 0.
+```
+
+```
+if age > 10 {
+    print("You can ride the roller-coaster or the ferris wheel.")
+} else if age >= 0 {
+    print("You can ride the ferris wheel.")
+} else {
+    assertionFailure("A person's age can't be less than zero.")
+}
+```
