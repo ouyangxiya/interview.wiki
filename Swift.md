@@ -29,6 +29,16 @@ Operator Methods
 ```
 reversedNames = names.sorted(by: >)
 ```
+
+### Trailing Closures
+
+Trailing closures are most useful when the closure is sufficiently long that it is not possible to write it inline on a single line.
+```
+reversedNames = names.sorted() { $0 > $1 }
+```
+```
+reversedNames = names.sorted { $0 > $1 }
+```
 # Error Handling
 There are four ways to handle errors in Swift. You can propagate the error from a function to the code that calls that function, handle the error using a do-catch statement, handle the error as an optional value, or assert that the error will not occur. Each approach is described in a section below.
 ```
