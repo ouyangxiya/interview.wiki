@@ -1,3 +1,11 @@
+# Closure
+Closures are self-contained blocks of functionality that can be passed around and used in your code. Closures in Swift are similar to blocks in C and Objective-C and to lambdas in other programming languages.
+```
+{ (parameters) -> return type in
+    statements
+}
+```
+
 # Error Handling
 There are four ways to handle errors in Swift. You can propagate the error from a function to the code that calls that function, handle the error using a do-catch statement, handle the error as an optional value, or assert that the error will not occur. Each approach is described in a section below.
 ```
