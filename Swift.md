@@ -38,7 +38,21 @@ reversedNames = names.sorted() { $0 > $1 }
 ```
 ```
 reversedNames = names.sorted { $0 > $1 }
+
+### Capturing Values
+
+```func makeIncrementer(forIncrement amount: Int) -> () -> Int {
+    var runningTotal = 0
+    func incrementer() -> Int {
+        runningTotal += amount
+        return runningTotal
+    }
+    return incrementer
+}
 ```
+### Escaping Closures
+
+
 # Error Handling
 There are four ways to handle errors in Swift. You can propagate the error from a function to the code that calls that function, handle the error using a do-catch statement, handle the error as an optional value, or assert that the error will not occur. Each approach is described in a section below.
 ```
