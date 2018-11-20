@@ -1,6 +1,7 @@
 # Collection types
 Swift provides three primary collection types, known as arrays, sets, and dictionaries, 
 
+### Array
 ```
 var threeDoubles = Array(repeating: 0.0, count: 3)
 // threeDoubles is of type [Double], and equals [0.0, 0.0, 0.0]
@@ -10,6 +11,8 @@ for (index, value) in shoppingList.enumerated() {
     print("Item \(index + 1): \(value)")
 }
 ```
+
+### Set
 
 # Type Casting
 Use the type check operator (is) to check whether an instance is of a certain subclass type
