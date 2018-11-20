@@ -107,37 +107,19 @@ let precomposed: Character = "\u{D55C}"                  // 한
 let decomposed: Character = "\u{1112}\u{1161}\u{11AB}"   // ᄒ, ᅡ, ᆫ
 // precomposed is 한, decomposed is 한
 ```
+### Substrings
+When you get a substring from a string—for example, using a subscript or a method like prefix(_:)—the result is an instance of Substring, not another string. Substrings in Swift have most of the same methods as strings, which means you can work with substrings the same way you work with strings. However, unlike strings, you use substrings for only a short amount of time while performing actions on a string. When you’re ready to store the result for a longer time, you convert the substring to an instance of String.
 
-### String Indices
 ```
-let greeting = "Guten Tag!"
-greeting[greeting.startIndex]
-// G
-greeting[greeting.index(before: greeting.endIndex)]
-// !
-greeting[greeting.index(after: greeting.startIndex)]
-// u
-let index = greeting.index(greeting.startIndex, offsetBy: 7)
-greeting[index]
-// a
+let greeting = "Hello, world!"
+let index = greeting.firstIndex(of: ",") ?? greeting.endIndex
+let beginning = greeting[..<index]
+// beginning is "Hello"
+
+// Convert the result to a String for long-term storage.
+let newString = String(beginning)
 ```
 
-### Inserting and Removing
-```var welcome = "hello"
-welcome.insert("!", at: welcome.endIndex)
-// welcome now equals "hello!"
-
-welcome.insert(contentsOf: " there", at: welcome.index(before: welcome.endIndex))
-// welcome now equals "hello there!"
-```
-```
-welcome.remove(at: welcome.index(before: welcome.endIndex))
-// welcome now equals "hello there"
-
-let range = welcome.index(welcome.endIndex, offsetBy: -6)..<welcome.endIndex
-welcome.removeSubrange(range)
-// welcome now equals "hello"
-```
 
 # The Basics
 
