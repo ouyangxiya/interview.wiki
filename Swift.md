@@ -1,4 +1,44 @@
+# Collection types
+Swift provides three primary collection types, known as arrays, sets, and dictionaries, 
+
+```
+var threeDoubles = Array(repeating: 0.0, count: 3)
+// threeDoubles is of type [Double], and equals [0.0, 0.0, 0.0]
+```
+
 # Type Casting
+Use the type check operator (is) to check whether an instance is of a certain subclass type
+```
+var movieCount = 0
+var songCount = 0
+
+for item in library {
+    if item is Movie {
+        movieCount += 1
+    } else if item is Song {
+        songCount += 1
+    }
+}
+
+print("Media library contains \(movieCount) movies and \(songCount) songs")
+// Prints "Media library contains 2 movies and 3 songs"
+```
+
+A constant or variable of a certain class type may actually refer to an instance of a subclass behind the scenes. Where you believe this is the case, you can try to downcast to the subclass type with a type cast operator (as? or as!).
+```
+for item in library {
+    if let movie = item as? Movie {
+        print("Movie: \(movie.name), dir. \(movie.director)")
+    } else if let song = item as? Song {
+        print("Song: \(song.name), by \(song.artist)")
+    }
+}
+```
+
+### Type Casting for Any and AnyObject
+* Any can represent an instance of any type at all, including function types.
+* AnyObject can represent an instance of any class type.
+
 
 
 # Closure
