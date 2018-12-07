@@ -1,8 +1,4 @@
 Welcome to the interview wiki!
-
+### [Java](https://github.com/ouyangxiya/interview/wiki/Java)
 ### [swift](https://github.com/ouyangxiya/interview/wiki/Swift)
-
-
-
-### Objective-C vs Swift messages dispatch
-https://blog.untitledkingdom.com/objective-c-vs-swift-messages-dispatch-9d5b7fd58327
+### [Objective-C vs Swift messages dispatch](https://blog.untitledkingdom.com/objective-c-vs-swift-messages-dispatch-9d5b7fd58327)
