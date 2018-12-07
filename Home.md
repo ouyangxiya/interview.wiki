@@ -1,6 +1,6 @@
 Welcome to the interview wiki!
 
-### swift
+### [swift](https://github.com/ouyangxiya/interview/wiki/Swift)
 
 
 ### Objective-C vs Swift messages dispatch
