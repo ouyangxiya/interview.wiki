@@ -89,10 +89,12 @@ reversedNames = names.sorted() { $0 > $1 }
 ```
 ```
 reversedNames = names.sorted { $0 > $1 }
+```
 
 ### Capturing Values
 
-```func makeIncrementer(forIncrement amount: Int) -> () -> Int {
+```
+func makeIncrementer(forIncrement amount: Int) -> () -> Int {
     var runningTotal = 0
     func incrementer() -> Int {
         runningTotal += amount
@@ -101,7 +103,16 @@ reversedNames = names.sorted { $0 > $1 }
     return incrementer
 }
 ```
+
 ### Escaping Closures
+```
+var completionHandlers: [() -> Void] = []
+func someFunctionWithEscapingClosure(completionHandler: @escaping () -> Void) {
+    completionHandlers.append(completionHandler)
+}
+```
+
+A closure is said to escape a function when the closure is passed as an argument to the function, but is called after the function returns. 
 
 
 # Error Handling
