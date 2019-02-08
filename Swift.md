@@ -428,3 +428,6 @@ Classes have additional capabilities that structures don’t have:
 * Type casting enables you to check and interpret the type of a class instance at runtime.
 * Deinitializers enable an instance of a class to free up any resources it has assigned.
 * Reference counting allows more than one reference to a class instance.
+
+Choosing Between Structures and Classes.
+https://developer.apple.com/documentation/swift/choosing_between_structures_and_classes
